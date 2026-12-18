@@ -27,6 +27,10 @@ Hepsi bu. Başka hiçbir şeye ihtiyacınız yok. İnternet? Yok. Bağımlılık
 
 Bu programı çalıştırmadan önce çay demleyin, kitap açın veya hayatınızı sorgulayın. Bitmesi uzun sürebilir. Çok uzun. Gerçekten çok uzun.
 
+### Yeni Özellik (Abartılı Branch'te)
+
+Artık daha da yavaş! (Hayır, değil ama öyle diyelim.)
+
 ## Lisans
 
 Bu proje MIT lisansı altındadır. Yani kopyalayabilirsiniz, değiştirebilirsiniz, satabilirsiniz ama neden satarsınız ki? Kimse almaz.
